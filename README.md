@@ -8,7 +8,7 @@
 
 <img align="left" width="390" alt="🦑" src="https://github-readme-stats.vercel.app/api?username=rizkifajara&show_icons=true&theme=radical">
 
-<img align="right" width="390" alt="🦑" src="https://github.com/rizkifajara/rizkifajara/blob/main/github-metrics.svg" style="border: 1px solid #3D444D; border-radius: 10px;">
+<img align="right" width="390" alt="🦑" src="github-metrics.svg" style="border: 1px solid #3D444D; border-radius: 10px;">
 
 <img align="left" width="390" alt="🦑" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizkifajara&layout=compact&theme=radical">
 
@@ -122,8 +122,8 @@
   </tr>
 </table>
 
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=anonymoux_zero&redirect=true"><img align="left" width="390" alt="🦑" src="https://spotify-github-profile.kittinanx.com/api/view?uid=anonymoux_zero&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false"></a>
+<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=anonymoux_zero&redirect=true"><img align="left" width="390" alt="Spotify now playing" src="https://spotify-github-profile.kittinanx.com/api/view?uid=anonymoux_zero&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false"></a>
 
 <img align="right" width="390" alt="🦑" src="https://leetcard.jacoblin.cool/rizkifajar456?ext=activity&font=inconsolata">
 
-<img align="right" width="390" alt="🦑" src="https://github.com/rizkifajara/rizkifajara/blob/main/github-metrics-anilist.svg" style="border: 1px solid #3D444D; border-radius: 10px;">
+<img align="right" width="390" alt="🦑" src="github-metrics-anilist.svg" style="border: 1px solid #3D444D; border-radius: 10px;">
